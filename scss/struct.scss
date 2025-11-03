@@ -4,17 +4,23 @@
  box-sizing: border-box;
 }
 html, body {
- height: 100%
+    
+ height: 100%;
+ 
 }
 h1, h2, h3, h4, h5, h6, p {
- margin-bottom: 16px
+ margin-bottom: 16px;
 }
 
+
+
 #mainBody{
-    
-    height: 100%;       width: 100%;
+    min-height: 100%;       
+    width: 100%;
     position: relative;
 
+   
+    
     nav{
 
         
@@ -66,6 +72,7 @@ h1, h2, h3, h4, h5, h6, p {
 
             height: 25px;       width: 32px;
             background-image: url(../images/icon/menu_icon.png);
+            
             background-position: center;
             background-size: cover;
             margin: 45.5px 38px auto auto;
@@ -73,8 +80,7 @@ h1, h2, h3, h4, h5, h6, p {
     }
 
     #contentBody{
-        
-        height: auto;   width: 100%;
+        min-height: 80%;   width: 100%;
         margin-top: 100px;
     }
 
@@ -83,8 +89,7 @@ h1, h2, h3, h4, h5, h6, p {
         position: absolute;
         bottom: 0;
         height: 44px;       width: 100%;
-        // display: flex;
-        // justify-content: space-between;
+      
 
         #footer_desktop{
             // display: none;
@@ -160,6 +165,35 @@ h1, h2, h3, h4, h5, h6, p {
     
 }
 
+#menu_mobile{
+    position: absolute;
+    display: none;
+
+    background-color: white;
+    height: 150px;      width: 140px;
+    top: 72px;     right: 38px;
+
+    
+    border: 5px solid black;
+    border-radius: 5px;
+    
+    #links_mobile{
+        display: flex;
+        flex-direction: column;
+        a{
+            text-decoration: none;
+            font-size: 20px;
+            text-indent: 10px;
+            height: 30px;
+            border-bottom: 2px solid black;
+            color: black;
+            
+        }
+    }
+
+}
+
+
 // Tablet Display
 @media (max-width: 980px) {
     
@@ -183,16 +217,16 @@ h1, h2, h3, h4, h5, h6, p {
         }
 
         footer{
-
+        
         #copyRight{
             font-size: 10px;
             font-family: "latoItal";
             color: #393939;
             margin-left: 40px;
         }
-
+        
         #footerLinks{
-
+        
             display: flex;
             justify-content: space-between;
             gap: 18px;
@@ -203,7 +237,7 @@ h1, h2, h3, h4, h5, h6, p {
                 color: #393939;
             }
         }
-
+        
         #socialMedia{
             display: flex;
             justify-content: space-between;
@@ -218,8 +252,8 @@ h1, h2, h3, h4, h5, h6, p {
         }
         }
     }
+    }
     
-}
 
 //Mobile Display
 @media (max-width: 700px) {

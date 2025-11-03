@@ -13,7 +13,7 @@ h1, h2, h3, h4, h5, h6, p {
 }
 
 #mainBody {
-  height: 100%;
+  min-height: 100%;
   width: 100%;
   position: relative;
 }
@@ -70,7 +70,7 @@ h1, h2, h3, h4, h5, h6, p {
   margin: 45.5px 38px auto auto;
 }
 #mainBody #contentBody {
-  height: auto;
+  min-height: 80%;
   width: 100%;
   margin-top: 100px;
 }
@@ -139,6 +139,30 @@ h1, h2, h3, h4, h5, h6, p {
   justify-content: center;
 }
 
+#menu_mobile {
+  position: absolute;
+  display: none;
+  background-color: white;
+  height: 150px;
+  width: 140px;
+  top: 72px;
+  right: 38px;
+  border: 5px solid black;
+  border-radius: 5px;
+}
+#menu_mobile #links_mobile {
+  display: flex;
+  flex-direction: column;
+}
+#menu_mobile #links_mobile a {
+  text-decoration: none;
+  font-size: 20px;
+  text-indent: 10px;
+  height: 30px;
+  border-bottom: 2px solid black;
+  color: black;
+}
+
 @media (max-width: 980px) {
   #mainBody nav #logoBox {
     height: 47px;
@@ -205,7 +229,6 @@ h1, h2, h3, h4, h5, h6, p {
   background-size: cover;
 }
 .page_home #homeBody {
-  border: 2px solid green;
   position: relative;
   height: 401.9px;
   width: 441.9px;
@@ -288,6 +311,90 @@ h1, h2, h3, h4, h5, h6, p {
   background-color: #FFD972;
 }
 
+#loginBody {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 250px;
+  align-items: center;
+  height: auto;
+  width: 100%;
+}
+#loginBody .submite_Btm {
+  height: 52px;
+  width: 100%;
+  border-radius: 25px;
+  border: none;
+  box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.25);
+  background-color: #FFD972;
+  font-size: 25px;
+  font-family: "cavReg";
+}
+#loginBody input {
+  height: 15px;
+  width: 100%;
+  margin-bottom: 52px;
+  outline: none;
+  background-color: #FFD972;
+  border: none;
+  border-bottom: 3px solid black;
+}
+#loginBody input::placeholder {
+  font-size: 12px;
+  color: black;
+  font-family: "latoReg";
+}
+#loginBody #loginBlock {
+  width: 207px;
+}
+#loginBody #loginBlock h2 {
+  font-size: 30px;
+  font-family: "latoReg";
+  font-weight: normal;
+  margin-bottom: 60px;
+}
+#loginBody #loginBlock #login_Fail {
+  display: none;
+  color: red;
+  font-family: "latoReg";
+}
+#loginBody #signUpBlock {
+  width: 207px;
+}
+#loginBody #signUpBlock h3 {
+  font-size: 12px;
+  font-family: "latoItal";
+  font-weight: normal;
+  margin-bottom: 0px;
+}
+#loginBody #signUpBlock h2 {
+  font-size: 30px;
+  font-family: "latoReg";
+  font-weight: normal;
+  margin-bottom: 60px;
+}
+#loginBody #signUpBlock #field_fail {
+  margin-bottom: 10px;
+  display: none;
+}
+#loginBody #signUpBlock #field_fail li {
+  color: red;
+  font-size: 13px;
+  font-family: "latoReg";
+}
+
+@media (max-width: 980px) {
+  #loginBody {
+    flex-direction: column;
+  }
+  #signUpBlock {
+    margin-bottom: 173px;
+  }
+}
+@media (max-width: 700px) {
+  #signUpBlock {
+    margin-bottom: 173px;
+  }
+}
 .create_login {
   background-color: #FFD972;
 }
@@ -298,17 +405,17 @@ h1, h2, h3, h4, h5, h6, p {
 
 @font-face {
   font-family: "cavReg";
-  src: url("/css/fonts/Caveat-Regular.ttf");
+  src: url(fonts/Caveat-Regular.ttf);
 }
 @font-face {
   font-family: "cavBol";
-  src: url("/css/fonts/Caveat-Bold.ttf");
+  src: url(fonts/Caveat-Bold.ttf);
 }
 @font-face {
   font-family: "latoItal";
-  src: url("/css/fonts/Lato-Italic.ttf");
+  src: url(fonts/Lato-Italic.ttf);
 }
 @font-face {
   font-family: "latoReg";
-  src: url("/css/fonts/Lato-Regular.ttf");
+  src: url(fonts/Lato-Regular.ttf);
 }
